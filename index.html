@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#140d1f">
+  <title>Juegos para la reunión</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎉</text></svg>">
+  <style>
+    :root { --bg:#140d1f; --bg2:#24123a; --card:rgba(255,255,255,.06); --line:rgba(255,255,255,.12); --text:#fff7ec; --muted:rgba(255,247,236,.62); --gold:#ffc847; --pink:#ff4f8b; --teal:#2de1c2;
+      font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin:0; min-height:100vh; color:var(--text);
+      background: radial-gradient(1200px 600px at 10% -10%, rgba(255,79,139,.22), transparent 60%),
+                  radial-gradient(900px 600px at 110% 110%, rgba(45,225,194,.16), transparent 60%),
+                  linear-gradient(160deg, var(--bg), var(--bg2)); background-attachment: fixed; }
+    main { max-width: 1100px; margin: 0 auto; padding: 8vh 24px 48px; }
+    h1 { font-size: clamp(38px, 6vw, 76px); font-weight: 900; letter-spacing: -.02em; margin: 0; line-height: 1.05; }
+    h1 span { background: linear-gradient(90deg, var(--gold), var(--pink)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .sub { color: var(--muted); font-size: 18px; margin: 12px 0 40px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+    .game { display: flex; flex-direction: column; gap: 10px; padding: 24px; border-radius: 22px; background: var(--card); border: 1px solid var(--line);
+      color: inherit; text-decoration: none; transition: transform .15s, border-color .15s, background .15s; }
+    a.game:hover { transform: translateY(-4px); border-color: var(--gold); background: rgba(255,255,255,.1); }
+    .emoji { font-size: 44px; }
+    .game h2 { margin: 0; font-size: 24px; }
+    .game p { margin: 0; color: var(--muted); line-height: 1.4; }
+    .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: auto; padding-top: 8px; }
+    .tag { font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: rgba(45,225,194,.15); color: var(--teal); }
+    .soon { opacity: .45; border-style: dashed; }
+    .soon .tag { background: var(--card); color: var(--muted); }
+    footer { color: var(--muted); font-size: 14px; margin-top: 48px; text-align: center; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Juegos para<br><span>la reunión</span></h1>
+    <p class="sub">Proyecta en la pantalla y jueguen desde el celular escaneando un QR.</p>
+
+    <div class="grid">
+      <!-- Para agregar un juego: crea games/<nombre>/ y copia una tarjeta como esta. -->
+      <a class="game" href="games/quien-es-mas-probable/">
+        <div class="emoji">🤔</div>
+        <h2>¿Quién es más probable…?</h2>
+        <p>Todos votan por quién encaja mejor con cada pregunta. Gana quien junte más títulos.</p>
+        <div class="tags"><span class="tag">QR + celulares</span><span class="tag">2–40 jugadores</span></div>
+      </a>
+
+      <div class="game soon">
+        <div class="emoji">✨</div>
+        <h2>Próximamente</h2>
+        <p>Más juegos en camino.</p>
+        <div class="tags"><span class="tag">Pronto</span></div>
+      </div>
+    </div>
+
+    <footer>Hecho para pasarla bien 🎉</footer>
+  </main>
+</body>
+</html>
