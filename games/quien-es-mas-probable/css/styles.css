@@ -167,3 +167,32 @@ textarea, .settings-row input[type=number] { background: rgba(0, 0, 0, 0.25); bo
 }
 
 .back { color: var(--muted); }
+
+/* ---------- v2: configuración del anfitrión ---------- */
+.btn.ghost { background: transparent; }
+.divider { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 13px; margin: 10px 0 2px; }
+.divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.setup { max-width: 1100px; margin: 0 auto; padding: 32px 24px 48px; }
+.setup-head h1 { font-size: clamp(30px, 4vw, 48px); font-weight: 900; margin-top: 10px; }
+.setup-head p { margin: 4px 0 18px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+.field { display: flex; flex-direction: column; gap: 6px; font-weight: 700; font-size: 14px; }
+.field small, .settings-grid label small { font-weight: 600; color: var(--muted); margin-left: 6px; }
+.field input:not([type=checkbox]) { background: rgba(0, 0, 0, 0.25); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; font-size: 15px; }
+.field.inline { flex-direction: row; align-items: center; gap: 10px; }
+.field.inline input { width: 80px; }
+.help { margin: 0; font-weight: 500; color: var(--muted); font-size: 13px; }
+.settings-grid textarea { width: 100%; resize: vertical; }
+.pack-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip-btn { border: 1px solid var(--line); background: rgba(255, 255, 255, 0.08); border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 700; cursor: pointer; }
+.chip-btn:hover { background: rgba(255, 255, 255, 0.16); }
+.chip-btn.danger { color: #ff9a92; }
+.pill.warn { background: rgba(255, 90, 78, 0.2); border-color: rgba(255, 90, 78, 0.5); }
+.icon-btn.active { background: rgba(255, 90, 78, 0.25); border-color: rgba(255, 90, 78, 0.6); }
+.qr-card.locked .qr { filter: blur(6px) grayscale(1); opacity: 0.35; }
+.event { margin: 0; color: var(--pink); font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+.name-form { display: flex; flex-direction: column; gap: 10px; width: 100%; max-width: 360px; margin: 8px 0; }
+.name-form input { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; font-size: 20px; font-weight: 700; text-align: center; }
+.back { color: var(--muted); }
+.settings-grid .field > label { display: block; font-weight: 700; }
+.chip-btn.accent { background: rgba(255, 200, 71, 0.18); border-color: rgba(255, 200, 71, 0.5); }
